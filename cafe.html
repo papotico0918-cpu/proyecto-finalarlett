@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="es-DO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Café Digital ITLA — Instituto Tecnológico de Las Américas</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+    <style>
+      :root {
+        --bs-font-sans-serif: "DM Sans", sans-serif;
+        --itla-navy: #135151;
+        --itla-navy-dark: #001a3a;
+        --itla-navy-mid: #204e56;
+        --itla-cyan: #1e8e98;
+        --itla-cyan-rgb: 30, 142, 152;
+      }
+      body {
+        font-family: "DM Sans", sans-serif;
+      }
+      h1, h2, h3, h4, h5, h6 {
+        font-family: "Syne", sans-serif;
+      }
+      /* Ajuste para que el dropdown se vea bien con tu diseño */
+      .dropdown-item.active, .dropdown-item:active {
+        background-color: var(--itla-cyan);
+      }
+    </style>
+  </head>
+
+  <body class="bg-light">
+    <div style="background: var(--itla-navy-mid)" class="py-2 small">
+      <div class="container d-flex align-items-center justify-content-between flex-wrap gap-2">
+        <div class="d-flex align-items-center gap-3 flex-wrap">
+          <a href="tel:8097384852" class="text-white-50 text-decoration-none">
+            <i class="bi bi-telephone-fill me-1"></i>(809) 738-4852
+          </a>
+          <a href="mailto:info@itla.edu.do" class="text-white-50 text-decoration-none">
+            <i class="bi bi-envelope-fill me-1"></i>info@itla.edu.do
+          </a>
+        </div>
+        <div class="d-flex gap-2">
+          <a href="https://www.facebook.com/ITLARD/" class="text-white-50 text-decoration-none fs-5" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://x.com/ITLARD" class="text-white-50 text-decoration-none fs-5" aria-label="Twitter/X"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://www.instagram.com/itlard/" class="text-white-50 text-decoration-none fs-5" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.youtube.com/@ITLARD" class="text-white-50 text-decoration-none fs-5" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="sticky-top shadow" style="background: var(--itla-navy)">
+      <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Menú principal">
+        <div class="container">
+          <a class="navbar-brand" href="https://itla.edu.do">
+            <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA Logo" height="42" />
+          </a>
+          <button class="navbar-toggler border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menú">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-1">
+              <li class="nav-item">
+                <a class="nav-link fw-semibold" style="font-family: 'Syne', sans-serif; font-size: 0.82rem; letter-spacing: 0.04em;" href="index.html">Inicio</a>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle fw-semibold" style="font-family: 'Syne', sans-serif; font-size: 0.82rem; letter-spacing: 0.04em;" href="#" data-bs-toggle="dropdown">Sobre ITLA</a>
+                <ul class="dropdown-menu dropdown-menu-dark border-secondary rounded-3 shadow-lg py-2">
+                  <li><a class="dropdown-item rounded-2" href="quienes-somos.html">Quiénes somos</a></li>
+                  <li><a class="dropdown-item rounded-2" href="historia.html">Historia</a></li>
+                  <li><a class="dropdown-item rounded-2" href="rectoria.html">Rectoría</a></li>
+                  <li><a class="dropdown-item rounded-2 text-secondary" href="#">Organigrama</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle fw-semibold" style="font-family: 'Syne', sans-serif; font-size: 0.82rem; letter-spacing: 0.04em;" href="#" data-bs-toggle="dropdown">Oferta Académica</a>
+                <ul class="dropdown-menu dropdown-menu-dark border-secondary rounded-3 shadow-lg py-2">
+                  <li><a class="dropdown-item rounded-2" href="tecnico-superior.html">Técnico Superior</a></li>
+                  <li><a class="dropdown-item rounded-2 text-secondary" href="#">Educación Continua</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link fw-semibold text-white-50" style="font-family: 'Syne', sans-serif; font-size: 0.82rem; letter-spacing: 0.04em;" href="#">Admisiones</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link fw-semibold text-white-50" style="font-family: 'Syne', sans-serif; font-size: 0.82rem; letter-spacing: 0.04em;" href="#">Becas</a>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle fw-semibold active" style="font-family: 'Syne', sans-serif; font-size: 0.82rem; letter-spacing: 0.04em; color: var(--itla-cyan) !important;" href="#" data-bs-toggle="dropdown">Docentes</a>
+                <ul class="dropdown-menu dropdown-menu-dark border-secondary rounded-3 shadow-lg py-2">
+                  <li><a class="dropdown-item rounded-2 active" href="cafe.html">Café Digital ITLA</a></li>
+                  <li><a class="dropdown-item rounded-2" href="gestion-docente.html">Gestión Docente</a></li>
+                  <li><a class="dropdown-item rounded-2 text-secondary" href="#">Aula Virtual</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link fw-semibold" style="font-family: 'Syne', sans-serif; font-size: 0.82rem; letter-spacing: 0.04em;" href="calidad-gestion.html">Calidad</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link fw-semibold" style="font-family: 'Syne', sans-serif; font-size: 0.82rem; letter-spacing: 0.04em;" href="transparencia.html">Transparencia</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link fw-semibold" style="font-family: 'Syne', sans-serif; font-size: 0.82rem; letter-spacing: 0.04em;" href="contacto.html">Contactos</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section style="background: linear-gradient(135deg, var(--itla-navy) 0%, #17314b 60%, #1f3c50 100%);" class="py-5 position-relative overflow-hidden">
+      <div class="position-absolute top-0 end-0 w-50 h-100" style="background: radial-gradient(ellipse 60% 80% at 80% 50%, rgba(var(--itla-cyan-rgb), 0.18) 0%, transparent 70%); pointer-events: none;"></div>
+      <div class="container position-relative" style="z-index: 1">
+        <span class="badge rounded-pill border mb-3 px-3 py-2" style="background: rgba(var(--itla-cyan-rgb), 0.12); border-color: rgba(var(--itla-cyan-rgb), 0.3) !important; color: var(--itla-cyan); font-family: 'Syne', sans-serif; font-size: 0.72rem; letter-spacing: 0.12em;">
+          <i class="bi bi-cup-hot-fill me-1"></i> INICIATIVA INSTITUCIONAL
+        </span>
+        <h1 class="fw-bold text-white mb-2" style="font-size: clamp(2rem, 5vw, 3rem)">
+          Café Digital <span style="color: var(--itla-cyan)">ITLA</span>
+        </h1>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-0">
+            <li class="breadcrumb-item"><a href="https://itla.edu.do" class="text-white-50 text-decoration-none small"><i class="bi bi-house-fill me-1"></i> Inicio</a></li>
+            <li class="breadcrumb-item active small" style="color: var(--itla-cyan)">Café Digital ITLA</li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <main class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="card border-0 shadow-sm rounded-4 mb-4">
+              <div class="card-body p-4">
+                <h4 class="fw-bold mb-4" style="color: var(--itla-navy)">Un Café con el Rector</h4>
+                <div class="row g-3 mb-4">
+                  <div class="col-sm-6">
+                    <div class="rounded-3 p-3 h-100" style="background: #f0f4f8; border-left: 3px solid var(--itla-cyan);">
+                      <div class="small text-secondary mb-1">Período</div>
+                      <div class="fw-bold" style="color: var(--itla-navy)">Oct 2024 — Jun 2025</div>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="rounded-3 p-3 h-100" style="background: #f0f4f8; border-left: 3px solid var(--itla-cyan);">
+                      <div class="small text-secondary mb-1">Comunidad</div>
+                      <div class="fw-bold" style="color: var(--itla-navy)">Toda la comunidad ITLA</div>
+                    </div>
+                  </div>
+                </div>
+                <p class="text-secondary mb-3">Durante este período se realizaron encuentros para evaluar y mejorar los principales aspectos de la institución:</p>
+                <div class="row g-2">
+                  <div class="col-6 col-md-3">
+                    <div class="text-center rounded-3 p-3" style="background: rgba(var(--itla-cyan-rgb), 0.08); border: 1px solid rgba(var(--itla-cyan-rgb), 0.2);">
+                      <i class="bi bi-mortarboard-fill fs-4 mb-1 d-block" style="color: var(--itla-cyan)"></i>
+                      <small class="fw-semibold" style="color: var(--itla-navy)">Calidad académica</small>
+                    </div>
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <div class="text-center rounded-3 p-3" style="background: rgba(var(--itla-cyan-rgb), 0.08); border: 1px solid rgba(var(--itla-cyan-rgb), 0.2);">
+                      <i class="bi bi-headset fs-4 mb-1 d-block" style="color: var(--itla-cyan)"></i>
+                      <small class="fw-semibold" style="color: var(--itla-navy)">Servicios</small>
+                    </div>
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <div class="text-center rounded-3 p-3" style="background: rgba(var(--itla-cyan-rgb), 0.08); border: 1px solid rgba(var(--itla-cyan-rgb), 0.2);">
+                      <i class="bi bi-building fs-4 mb-1 d-block" style="color: var(--itla-cyan)"></i>
+                      <small class="fw-semibold" style="color: var(--itla-navy)">Infraestructura</small>
+                    </div>
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <div class="text-center rounded-3 p-3" style="background: rgba(var(--itla-cyan-rgb), 0.08); border: 1px solid rgba(var(--itla-cyan-rgb), 0.2);">
+                      <i class="bi bi-cpu fs-4 mb-1 d-block" style="color: var(--itla-cyan)"></i>
+                      <small class="fw-semibold" style="color: var(--itla-navy)">Tecnología</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="rounded-4 p-4 mb-4 text-white" style="background: linear-gradient(135deg, var(--itla-navy) 0%, #234669 100%);">
+              <div class="row text-center g-3">
+                <div class="col-4">
+                  <div class="fw-bold mb-1" style="font-family: 'Syne', sans-serif; font-size: 2.5rem; color: var(--itla-cyan);">15</div>
+                  <div class="small text-white-50">Encuentros</div>
+                </div>
+                <div class="col-4">
+                  <div class="fw-bold mb-1" style="font-family: 'Syne', sans-serif; font-size: 2.5rem; color: var(--itla-cyan);">9+</div>
+                  <div class="small text-white-50">Recintos</div>
+                </div>
+                <div class="col-4">
+                  <div class="fw-bold mb-1" style="font-family: 'Syne', sans-serif; font-size: 2.5rem; color: var(--itla-cyan);">100%</div>
+                  <div class="small text-white-50">Participación</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card border-0 shadow-sm rounded-4 mb-4">
+              <div class="card-body p-4">
+                <h5 class="fw-bold mb-3" style="color: var(--itla-navy)">Resultados obtenidos</h5>
+                <p class="text-secondary small mb-4">Se realizaron 15 encuentros con estudiantes, docentes y personal administrativo logrando una participación histórica.</p>
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <div class="d-flex gap-3 align-items-start rounded-3 p-3" style="background: #f0f4f8">
+                      <div class="rounded-2 d-flex align-items-center justify-content-center flex-shrink-0" style="width: 2.5rem; height: 2.5rem; background: rgba(var(--itla-cyan-rgb), 0.15);">
+                        <i class="bi bi-lightbulb-fill" style="color: var(--itla-cyan)"></i>
+                      </div>
+                      <div>
+                        <div class="fw-bold small" style="color: var(--itla-navy)">Ideas recopiladas</div>
+                        <p class="mb-0 small text-secondary">Recoger propuestas de mejora de la comunidad</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="d-flex gap-3 align-items-start rounded-3 p-3" style="background: #f0f4f8">
+                      <div class="rounded-2 d-flex align-items-center justify-content-center flex-shrink-0" style="width: 2.5rem; height: 2.5rem; background: rgba(var(--itla-cyan-rgb), 0.15);">
+                        <i class="bi bi-star-fill" style="color: var(--itla-cyan)"></i>
+                      </div>
+                      <div>
+                        <div class="fw-bold small" style="color: var(--itla-navy)">Calidad fortalecida</div>
+                        <p class="mb-0 small text-secondary">Mejoras concretas aplicadas</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="rounded-4 p-4" style="background: linear-gradient(135deg, var(--itla-navy), #2d5378);">
+              <h4 class="fw-bold text-white text-center mb-4"><i class="bi bi-send-fill me-2" style="color: var(--itla-cyan)"></i>Envía tu propuesta</h4>
+              <form>
+                <div class="mb-3">
+                  <label class="form-label text-white-50 small fw-semibold">Correo electrónico</label>
+                  <input type="email" class="form-control rounded-3 bg-white bg-opacity-10 border-0 text-white" placeholder="correo@itla.edu.do" style="background-color: rgba(255,255,255,0.1)">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label text-white-50 small fw-semibold">Recinto</label>
+                  <select class="form-select rounded-3 border-0" style="background-color: rgba(255,255,255,0.1); color: white;">
+                    <option class="text-dark">Seleccione su recinto</option>
+                    <option class="text-dark">Sede La Caleta</option>
+                    <option class="text-dark">Santo Domingo Este</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label text-white-50 small fw-semibold">Título</label>
+                  <input type="text" class="form-control rounded-3 bg-white bg-opacity-10 border-0 text-white" style="background-color: rgba(255,255,255,0.1)">
+                </div>
+                <div class="mb-4">
+                  <label class="form-label text-white-50 small fw-semibold">Descripción</label>
+                  <textarea class="form-control rounded-3 bg-white bg-opacity-10 border-0 text-white" rows="4" style="background-color: rgba(255,255,255,0.1)"></textarea>
+                </div>
+                <button type="submit" class="btn fw-bold w-100 rounded-3 py-2 text-white" style="background: linear-gradient(135deg, var(--itla-cyan), #0f666f); border: none;">Enviar propuesta</button>
+              </form>
+            </div>
+          </div>
+
+          <aside class="col-lg-4">
+            <div class="card border-0 shadow-sm rounded-4 mb-4 overflow-hidden">
+              <div class="card-header border-0 py-3 px-4 d-flex align-items-center gap-2" style="background: linear-gradient(135deg, var(--itla-navy) 0%, #234669 100%);">
+                <i class="bi bi-list-ol" style="color: var(--itla-cyan)"></i>
+                <span class="fw-bold text-white" style="font-family: 'Syne', sans-serif; font-size: 0.92rem;">¿Cómo participar?</span>
+              </div>
+              <div class="card-body p-4">
+                <ul class="list-unstyled mb-0">
+                  <li class="d-flex align-items-start gap-3 mb-3">
+                    <span class="badge rounded-circle d-flex align-items-center justify-content-center" style="width: 1.8rem; height: 1.8rem; background: rgba(var(--itla-cyan-rgb), 0.15); color: var(--itla-cyan);">1</span>
+                    <span class="small pt-1">Ingresa al formulario de propuestas</span>
+                  </li>
+                  <li class="d-flex align-items-start gap-3 mb-3">
+                    <span class="badge rounded-circle d-flex align-items-center justify-content-center" style="width: 1.8rem; height: 1.8rem; background: rgba(var(--itla-cyan-rgb), 0.15); color: var(--itla-cyan);">2</span>
+                    <span class="small pt-1">Identifícate con tu correo institucional</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer class="bg-dark text-white pt-5 pb-4 border-top border-4 border-warning">
+  <div class="container">
+    <div class="row gy-4">
+      
+      <div class="col-lg-4 col-md-12">
+        <div class="bg-white d-inline-block p-2 rounded mb-3">
+          <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" height="45" alt="ITLA" style="filter: brightness(0);">
+        </div>
+        <p class="text-secondary small">
+          Líderes en educación tecnológica en la República Dominicana. Formando los profesionales del futuro con excelencia y valores.
+        </p>
+        <div class="d-flex gap-3 mt-3">
+          <i class="bi bi-facebook text-secondary"></i>
+          <i class="bi bi-instagram text-secondary"></i>
+          <i class="bi bi-twitter-x text-secondary"></i>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-6">
+        <h6 class="text-warning fw-bold mb-3 small text-uppercase">Institución</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="quienes-somos.html" class="text-white-50 text-decoration-none small d-block mb-2">Quiénes Somos</a></li>
+          <li><a href="historia.html" class="text-white-50 text-decoration-none small d-block mb-2">Historia</a></li>
+          <li><a href="rectoria.html" class="text-white-50 text-decoration-none small d-block mb-2">Rectoría</a></li>
+          <li><a href="calidad-gestion.html" class="text-white-50 text-decoration-none small d-block mb-2">Calidad</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6">
+        <h6 class="text-warning fw-bold mb-3 small text-uppercase">Enlaces Rápidos</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="gestion-docente.html" class="text-white-50 text-decoration-none small d-block mb-2">Docentes</a></li>
+          <li><a href="cafe.html" class="text-white-50 text-decoration-none small d-block mb-2">Café Digital</a></li>
+          <li><a href="transparencia.html" class="text-white-50 text-decoration-none small d-block mb-2">Transparencia</a></li>
+          <li><a href="contacto.html" class="text-white-50 text-decoration-none small d-block mb-2">Contacto</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none small d-block mb-2">Carreras</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-12">
+        <h6 class="text-warning fw-bold mb-3 small text-uppercase">Contacto</h6>
+        <p class="text-white-50 small mb-2">
+          <i class="bi bi-geo-alt-fill text-warning me-2"></i>Km. 27 Autopista Las Américas, RD.
+        </p>
+        <p class="text-white-50 small mb-2">
+          <i class="bi bi-telephone-fill text-warning me-2"></i>809-738-4852
+        </p>
+        <p class="text-white-50 small">
+          <i class="bi bi-envelope-fill text-warning me-2"></i>info@itla.edu.do
+        </p>
+      </div>
+
+    </div>
+
+    <div class="row mt-5 pt-3 border-top border-secondary align-items-center">
+      <div class="col-md-6 text-center text-md-start">
+        <span class="text-secondary small">© 2026 Instituto Tecnológico de Las Américas</span>
+      </div>
+      <div class="col-md-6 text-center text-md-end">
+        <div class="d-flex justify-content-center justify-content-md-end gap-2 opacity-50">
+           <img src="https://itla.edu.do/wp-content/uploads/2023/04/nortic-a2.png" height="30" style="filter: grayscale(1) invert(1);">
+           <img src="https://itla.edu.do/wp-content/uploads/2023/04/nortic-a3.png" height="30" style="filter: grayscale(1) invert(1);">
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

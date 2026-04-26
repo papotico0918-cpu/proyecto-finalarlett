@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es-DO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rectoría – ITLA</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --itla-navy:     #135151;
+      --itla-navy-dark:#0a2a2a;
+      --itla-cyan:     #1e8e98;
+      --itla-gold:     #f5a623;
+    }
+    
+    body { font-family: 'DM Sans', sans-serif; background-color: #f8f9fa; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Syne', sans-serif; }
+
+    /* Animaciones */
+    .fade-in-up { animation: fadeInUp 0.8s ease-out forwards; }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Estilo para el Logo Blanco en Nav Blanco */
+    .nav-logo-container {
+      background-color: var(--itla-navy);
+      padding: 8px 15px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+
+    .bg-itla-gradient {
+      background: linear-gradient(135deg, var(--itla-navy) 0%, #17314b 100%);
+    }
+
+    .rector-card {
+      border: none;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      border-bottom: 4px solid var(--itla-gold);
+    }
+
+    .img-priority {
+      height: 200px;
+      object-fit: cover;
+      border-radius: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(5px);
+      padding: 30px;
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+<div class="py-2 small text-white" style="background: var(--itla-navy-dark);">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div class="d-none d-md-block small opacity-75">
+      <i class="bi bi-info-circle me-1"></i> Despacho del Rector - ITLA
+    </div>
+    <div class="d-flex gap-3">
+      <a href="mailto:rectoria@itla.edu.do" class="text-white text-decoration-none small"><i class="bi bi-envelope-fill me-1"></i>rectoria@itla.edu.do</a>
+    </div>
+  </div>
+</div>
+
+<header class="sticky-top shadow-sm bg-white">
+  <nav class="navbar navbar-expand-lg navbar-light py-3">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <div class="nav-logo-container">
+          <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA Logo" height="40" />
+        </div>
+      </a>
+      
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#itlaNav">
+        <i class="bi bi-list fs-2 text-primary"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="itlaNav">
+        <ul class="navbar-nav ms-auto gap-2">
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="index.html">Inicio</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle fw-semibold px-3 active text-primary" href="#" data-bs-toggle="dropdown">Sobre ITLA</a>
+            <ul class="dropdown-menu border-0 shadow-lg p-2">
+              <li><a class="dropdown-item rounded-2 active bg-light text-primary" href="rectoria.html">Rectoría</a></li>
+              <li><a class="dropdown-item rounded-2" href="quienes-somos.html">Quiénes somos</a></li>
+              <li><a class="dropdown-item rounded-2" href="historia.html">Historia</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="gestion-docente.html">Docentes</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<section class="bg-itla-gradient py-5 text-white">
+  <div class="container py-4 fade-in-up text-center">
+    <h1 class="display-4 fw-bold mb-2">Rectoría</h1>
+    <p class="lead opacity-75">Liderazgo Institucional y Transformación Tecnológica</p>
+  </div>
+</section>
+
+<main class="container py-5">
+  <div class="row g-5 align-items-center mb-5">
+    <div class="col-lg-5 fade-in-up">
+      <div class="card rector-card overflow-hidden rounded-4">
+        <img src="https://itla.edu.do/wp-content/uploads/2024/09/rector-rafael-feliz.jpg" alt="Rector Rafael Féliz" class="img-fluid">
+        <div class="p-4 bg-white text-center">
+          <h4 class="fw-bold mb-1">Rafael J. Féliz García</h4>
+          <p class="text-itla-cyan fw-bold mb-0">Rector del ITLA</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-7 fade-in-up">
+      <h2 class="fw-bold text-dark mb-4">Mensaje del Rector</h2>
+      <p class="text-secondary lh-lg fs-5 italic mb-4">
+        "Estamos comprometidos con una gestión abierta, innovadora y de cara al futuro. El ITLA no es solo una academia, es el motor de desarrollo tecnológico que República Dominicana necesita para competir globalmente."
+      </p>
+      
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="p-4 border-start border-4 border-info bg-white shadow-sm rounded-3">
+            <h6 class="fw-bold text-dark mb-2"><i class="bi bi-rocket-takeoff me-2 text-info"></i>Misión 2024-2028</h6>
+            <p class="small text-muted mb-0">Expandir nuestra presencia física a más provincias para democratizar el acceso a la tecnología.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="p-4 border-start border-4 border-warning bg-white shadow-sm rounded-3">
+            <h6 class="fw-bold text-dark mb-2"><i class="bi bi-star me-2 text-warning"></i>Excelencia</h6>
+            <p class="small text-muted mb-0">Mantener los estándares internacionales en cada una de nuestras certificaciones y carreras.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="py-5 fade-in-up">
+    <h3 class="fw-bold text-center mb-5">Ejes Estratégicos de la Gestión</h3>
+    <div class="row g-4 text-center">
+      <div class="col-md-4">
+        <img src="https://itla.edu.do/wp-content/uploads/2021/08/Software.jpg" class="img-priority w-100" alt="Innovación">
+        <h5 class="fw-bold">Innovación Curricular</h5>
+        <p class="small text-muted px-3">Actualización constante de nuestros pensums acorde a la demanda de la industria 4.0.</p>
+      </div>
+      <div class="col-md-4">
+        <img src="https://itla.edu.do/wp-content/uploads/2021/08/Ciberseguridad.jpg" class="img-priority w-100" alt="Ciberseguridad">
+        <h5 class="fw-bold">Infraestructura Tecnológica</h5>
+        <p class="small text-muted px-3">Equipamiento de laboratorios con tecnología de última generación para prácticas reales.</p>
+      </div>
+      <div class="col-md-4">
+        <img src="https://itla.edu.do/wp-content/uploads/2024/09/itla-moca-2.jpg" class="img-priority w-100" alt="Extensiones">
+        <h5 class="fw-bold">Vinculación Territorial</h5>
+        <p class="small text-muted px-3">Acercar el ITLA a las comunidades a través de nuevas extensiones y centros de capacitación.</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<section class="bg-itla-gradient py-5 text-white my-5">
+  <div class="container text-center py-4">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="stat-box">
+          <h2 class="display-4 fw-bold mb-0">15+</h2>
+          <p class="mb-0 opacity-75">Carreras Técnicas</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="stat-box">
+          <h2 class="display-4 fw-bold mb-0">90%</h2>
+          <p class="mb-0 opacity-75">Índice de Empleabilidad</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="stat-box">
+          <h2 class="display-4 fw-bold mb-0">5k+</h2>
+          <p class="mb-0 opacity-75">Estudiantes Activos</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer style="background: var(--itla-navy-dark);" class="text-white py-5">
+  <div class="container text-center">
+    <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA Logo Blanco" height="60" class="mb-4">
+    <p class="small opacity-50 mb-0">© 2026 ITLA — Instituto Tecnológico de las Américas.</p>
+    <p class="small opacity-50">Transparencia y Eficiencia en la Gestión Institucional.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

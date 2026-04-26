@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es-DO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contactos — ITLA</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --itla-navy: #135151;
+      --itla-navy-light: #1e8e98;
+      --itla-gold: #F4C542;
+      --itla-red: #E63946;
+    }
+    body { font-family: 'DM Sans', sans-serif; color: #333; }
+    h1, h2, h3, h4, h5, .font-display { font-family: 'Syne', sans-serif; }
+
+    /* Estilos de Navegación */
+    .bg-itla { background-color: var(--itla-navy) !important; }
+    .nav-link { font-family: 'Syne', sans-serif; font-size: 0.85rem; letter-spacing: 0.03em; }
+    
+    /* Hero */
+    .hero-contact {
+      background: linear-gradient(135deg, var(--itla-navy) 0%, #0d3a3a 100%);
+      padding: 60px 0;
+      border-bottom: 5px solid var(--itla-gold);
+    }
+
+    /* Cards de Contacto */
+    .contact-card {
+      transition: all 0.3s ease;
+      border: 1px solid #eee;
+    }
+    .contact-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+    }
+    .card-header-itla {
+      background: linear-gradient(45deg, var(--itla-navy), var(--itla-navy-light));
+      color: white;
+    }
+    
+    /* Buscador */
+    .search-focus:focus {
+      border-color: var(--itla-navy-light);
+      box-shadow: 0 0 0 0.25rem rgba(30, 142, 152, 0.25);
+    }
+  </style>
+</head>
+
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-itla sticky-top shadow">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA" height="35" />
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Sobre ITLA</a>
+          <ul class="dropdown-menu dropdown-menu-dark">
+            <li><a class="dropdown-item" href="quienes-somos.html">Quiénes somos</a></li>
+            <li><a class="dropdown-item" href="historia.html">Historia</a></li>
+            <li><a class="dropdown-item" href="rectoria.html">Rectoría</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link fw-semibold px-3" href="tecnico-profesional.html">Técnico Profesional</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="cafe.html">Café Digital</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="transparencia.html">Transparencia</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero-contact text-white">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-8">
+        <span class="badge rounded-pill mb-3 px-3 py-2" style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);">
+          <i class="bi bi-geo-alt-fill me-1"></i> PRESENCIA NACIONAL
+        </span>
+        <h1 class="display-4 fw-bold mb-2">Canales de Atención</h1>
+        <p class="lead opacity-75">Estamos cerca de ti. Encuentra el recinto más cercano o contáctanos vía telefónica.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="py-5">
+  <div class="container">
+    
+    <div class="row mb-5 align-items-center">
+      <div class="col-lg-6">
+        <h2 class="fw-bold text-itla mb-1">Nuestros Recintos</h2>
+        <div class="bg-itla mb-3" style="width: 50px; height: 4px;"></div>
+      </div>
+      <div class="col-lg-6">
+        <div class="input-group">
+          <span class="input-group-text bg-white border-end-0 rounded-start-pill ps-4">
+            <i class="bi bi-search text-muted"></i>
+          </span>
+          <input type="text" id="searchCards" class="form-control border-start-0 rounded-end-pill py-2 search-focus" placeholder="Filtrar por ciudad o nombre de recinto...">
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4" id="cardsContainer">
+      <div class="col-md-12 contact-item" data-search="la caleta central sede campus virtual">
+        <div class="card contact-card border-0 shadow-sm rounded-4 overflow-hidden" style="border-left: 6px solid var(--itla-navy-light) !important;">
+          <div class="row g-0">
+            <div class="col-md-4 card-header-itla p-4 d-flex flex-column justify-content-center align-items-center text-center">
+              <i class="bi bi-building-check fs-1 mb-2"></i>
+              <h4 class="fw-bold mb-0">Sede Central La Caleta</h4>
+              <small class="opacity-75">Campus Principal</small>
+            </div>
+            <div class="col-md-8">
+              <div class="card-body p-4">
+                <div class="row">
+                  <div class="col-sm-6">
+                    <p class="small mb-2"><i class="bi bi-geo-alt-fill text-itla me-2"></i><strong>Dirección:</strong><br>Autopista Las Américas, Km. 27, PCSD, La Caleta.</p>
+                    <p class="small mb-2"><i class="bi bi-telephone-fill text-itla me-2"></i><strong>Teléfono:</strong><br>809-738-4852</p>
+                  </div>
+                  <div class="col-sm-6">
+                    <p class="small mb-2"><i class="bi bi-envelope-fill text-itla me-2"></i><strong>Correo:</strong><br><a href="mailto:info@itla.edu.do" class="text-decoration-none text-dark">info@itla.edu.do</a></p>
+                    <p class="small"><i class="bi bi-clock-fill text-itla me-2"></i><strong>Horario:</strong><br>Lun–Vie | 8:00 AM – 4:00 PM</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 contact-item" data-search="santiago de los caballeros norte">
+        <div class="card h-100 contact-card border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="card-header card-header-itla border-0 py-3">
+            <h5 class="mb-0 fw-bold small"><i class="bi bi-geo-alt me-2"></i>Santiago</h5>
+          </div>
+          <div class="card-body p-4">
+            <p class="small mb-3">Edificio Aney Muñoz II, 2do Nivel, Av. 27 de Febrero.</p>
+            <hr class="opacity-10">
+            <p class="small mb-2 text-itla fw-bold"><i class="bi bi-telephone me-2"></i>809-738-4852 (Opción 2)</p>
+            <p class="small mb-0 text-muted"><i class="bi bi-envelope me-2"></i>infosantiago@itla.edu.do</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 contact-item" data-search="santo domingo este sde parada cultura">
+        <div class="card h-100 contact-card border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="card-header card-header-itla border-0 py-3">
+            <h5 class="mb-0 fw-bold small"><i class="bi bi-geo-alt me-2"></i>Santo Domingo Este</h5>
+          </div>
+          <div class="card-body p-4">
+            <p class="small mb-3">Parada de la Cultura, C. Marginal Las Américas Este.</p>
+            <hr class="opacity-10">
+            <p class="small mb-2 text-itla fw-bold"><i class="bi bi-telephone me-2"></i>809-738-4852 (Opción 2)</p>
+            <p class="small mb-0 text-muted"><i class="bi bi-envelope me-2"></i>extensionsde@itla.edu.do</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 contact-item" data-search="bonao monseñor nouel">
+        <div class="card h-100 contact-card border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="card-header card-header-itla border-0 py-3">
+            <h5 class="mb-0 fw-bold small"><i class="bi bi-geo-alt me-2"></i>Bonao</h5>
+          </div>
+          <div class="card-body p-4">
+            <p class="small mb-3">Calle Duarte, Sector el 90, Centro Plaza Bonao.</p>
+            <hr class="opacity-10">
+            <p class="small mb-2 text-itla fw-bold"><i class="bi bi-telephone me-2"></i>809-738-4852 (Opción 2)</p>
+            <p class="small mb-0 text-muted"><i class="bi bi-envelope me-2"></i>bonao@itla.edu.do</p>
+          </div>
+        </div>
+      </div>
+
+    </div></div>
+</section>
+
+<footer class="bg-dark text-white pt-5 pb-4 border-top border-4 border-warning">
+  <div class="container">
+    <div class="row gy-4">
+      
+      <div class="col-lg-4 col-md-12">
+        <div class="bg-white d-inline-block p-2 rounded mb-3">
+          <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" height="45" alt="ITLA" style="filter: brightness(0);">
+        </div>
+        <p class="text-secondary small">
+          Líderes en educación tecnológica en la República Dominicana. Formando los profesionales del futuro con excelencia y valores.
+        </p>
+        <div class="d-flex gap-3 mt-3">
+          <i class="bi bi-facebook text-secondary"></i>
+          <i class="bi bi-instagram text-secondary"></i>
+          <i class="bi bi-twitter-x text-secondary"></i>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-6">
+        <h6 class="text-warning fw-bold mb-3 small text-uppercase">Institución</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="quienes-somos.html" class="text-white-50 text-decoration-none small d-block mb-2">Quiénes Somos</a></li>
+          <li><a href="historia.html" class="text-white-50 text-decoration-none small d-block mb-2">Historia</a></li>
+          <li><a href="rectoria.html" class="text-white-50 text-decoration-none small d-block mb-2">Rectoría</a></li>
+          <li><a href="calidad-gestion.html" class="text-white-50 text-decoration-none small d-block mb-2">Calidad</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6">
+        <h6 class="text-warning fw-bold mb-3 small text-uppercase">Enlaces Rápidos</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="gestion-docente.html" class="text-white-50 text-decoration-none small d-block mb-2">Docentes</a></li>
+          <li><a href="cafe.html" class="text-white-50 text-decoration-none small d-block mb-2">Café Digital</a></li>
+          <li><a href="transparencia.html" class="text-white-50 text-decoration-none small d-block mb-2">Transparencia</a></li>
+          <li><a href="contacto.html" class="text-white-50 text-decoration-none small d-block mb-2">Contacto</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none small d-block mb-2">Carreras</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-12">
+        <h6 class="text-warning fw-bold mb-3 small text-uppercase">Contacto</h6>
+        <p class="text-white-50 small mb-2">
+          <i class="bi bi-geo-alt-fill text-warning me-2"></i>Km. 27 Autopista Las Américas, RD.
+        </p>
+        <p class="text-white-50 small mb-2">
+          <i class="bi bi-telephone-fill text-warning me-2"></i>809-738-4852
+        </p>
+        <p class="text-white-50 small">
+          <i class="bi bi-envelope-fill text-warning me-2"></i>info@itla.edu.do
+        </p>
+      </div>
+
+    </div>
+
+    <div class="row mt-5 pt-3 border-top border-secondary align-items-center">
+      <div class="col-md-6 text-center text-md-start">
+        <span class="text-secondary small">© 2026 Instituto Tecnológico de Las Américas</span>
+      </div>
+      <div class="col-md-6 text-center text-md-end">
+        <div class="d-flex justify-content-center justify-content-md-end gap-2 opacity-50">
+           <img src="https://itla.edu.do/wp-content/uploads/2023/04/nortic-a2.png" height="30" style="filter: grayscale(1) invert(1);">
+           <img src="https://itla.edu.do/wp-content/uploads/2023/04/nortic-a3.png" height="30" style="filter: grayscale(1) invert(1);">
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  document.getElementById('searchCards').addEventListener('keyup', function() {
+    let filter = this.value.toLowerCase();
+    let items = document.querySelectorAll('.contact-item');
+    
+    items.forEach(item => {
+      let text = item.getAttribute('data-search').toLowerCase();
+      let content = item.innerText.toLowerCase();
+      
+      if (text.includes(filter) || content.includes(filter)) {
+        item.style.display = "";
+      } else {
+        item.style.display = "none";
+      }
+    });
+  });
+</script>
+
+</body>
+</html>

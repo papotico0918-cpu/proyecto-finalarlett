@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es-DO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calidad en la Gestión – ITLA</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bs-font-sans-serif: 'DM Sans', sans-serif;
+      --itla-navy:     #135151;
+      --itla-navy-dark:#001a3a;
+      --itla-navy-mid: #204e56;
+      --itla-cyan:     #1e8e98;
+      --itla-cyan-rgb: 30,142,152;
+    }
+    body { font-family: 'DM Sans', sans-serif; overflow-x: hidden; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Syne', sans-serif; }
+    
+    /* Animación suave para las tarjetas (Toque Wilson) */
+    .card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+    }
+
+    .btn-itla {
+      background: linear-gradient(135deg, var(--itla-cyan) 0%, #0f666f 100%);
+      border: none;
+      transition: all 0.3s ease;
+    }
+    .btn-itla:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(var(--itla-cyan-rgb), 0.4);
+      color: white;
+    }
+    .nav-link:hover { color: var(--itla-cyan) !important; }
+  </style>
+</head>
+
+<body class="bg-light">
+
+<div style="background:var(--itla-navy-mid);" class="py-2 small">
+  <div class="container d-flex align-items-center justify-content-between flex-wrap gap-2">
+    <div class="d-flex align-items-center gap-3">
+      <a href="tel:8097384852" class="text-white-50 text-decoration-none small"><i class="bi bi-telephone-fill me-1"></i>(809) 738-4852</a>
+      <a href="mailto:info@itla.edu.do" class="text-white-50 text-decoration-none small"><i class="bi bi-envelope-fill me-1"></i>info@itla.edu.do</a>
+    </div>
+    <div class="d-flex gap-3">
+      <a href="#" class="text-white-50"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="text-white-50"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="text-white-50"><i class="bi bi-youtube"></i></a>
+    </div>
+  </div>
+</div>
+
+<header class="sticky-top shadow" style="background:var(--itla-navy);">
+  <nav class="navbar navbar-expand-lg navbar-dark py-3">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA Logo" height="40" />
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#itlaNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="itlaNav">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="index.html">Inicio</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle fw-semibold px-3 active text-info" href="#" data-bs-toggle="dropdown">Sobre ITLA</a>
+            <ul class="dropdown-menu dropdown-menu-dark border-secondary shadow-lg">
+              <li><a class="dropdown-item" href="quienes-somos.html">Quiénes somos</a></li>
+              <li><a class="dropdown-item" href="historia.html">Historia</a></li>
+              <li><a class="dropdown-item" href="rectoria.html">Rectoría</a></li>
+              <li><hr class="dropdown-divider border-secondary"></li>
+              <li><a class="dropdown-item active" href="calidad-gestion.html">Calidad en la Gestión</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="tecnico-profesional.html">Técnico Profesional</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="cafe.html">Café Digital</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="transparencia.html">Transparencia</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold px-3" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<section style="background:linear-gradient(135deg,var(--itla-navy) 0%,#17314b 100%);" class="py-5 text-white">
+  <div class="container py-4">
+    <div class="row align-items-center text-center text-lg-start">
+      <div class="col-lg-7">
+        <span class="badge rounded-pill mb-3 py-2 px-3" style="background:rgba(30,142,152,0.2); color:var(--itla-cyan); border: 1px solid var(--itla-cyan);">SISTEMA DE CALIDAD</span>
+        <h1 class="display-4 fw-bold mb-3">Excelencia en la <span style="color:var(--itla-cyan);">Gestión</span></h1>
+        <p class="lead text-white-50">Comprometidos con la mejora continua y la satisfacción de nuestra comunidad académica.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      
+      <div class="col-lg-7">
+        <div class="card border-0 shadow-sm rounded-4 p-4 mb-4">
+          <h3 class="fw-bold mb-4" style="color:var(--itla-navy);">¿Qué hacemos en Calidad?</h3>
+          <p class="text-secondary">El Departamento de Calidad en la Gestión es el motor que asegura que todos nuestros procesos cumplan con los estándares internacionales y las expectativas de nuestros estudiantes y docentes.</p>
+          
+          <div class="row mt-4">
+            <div class="col-md-6 mb-3">
+              <div class="d-flex gap-3">
+                <i class="bi bi-shield-check text-info fs-4"></i>
+                <p class="small">Monitoreo constante de los servicios académicos y administrativos.</p>
+              </div>
+            </div>
+            <div class="col-md-6 mb-3">
+              <div class="d-flex gap-3">
+                <i class="bi bi-award text-info fs-4"></i>
+                <p class="small">Certificación bajo la Norma Internacional ISO 9001:2015.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card border-0 shadow-sm rounded-4 p-4">
+          <h4 class="fw-bold mb-4 text-navy">Trayectoria de Excelencia</h4>
+          <div class="list-group list-group-flush">
+            <div class="list-group-item bg-transparent border-0 ps-0">
+              <i class="bi bi-trophy-fill text-warning me-2"></i> Gran Premio Nacional a la Calidad (2012)
+            </div>
+            <div class="list-group-item bg-transparent border-0 ps-0">
+              <i class="bi bi-star-fill text-warning me-2"></i> Medalla de Oro Premio Nacional a la Calidad (2010)
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="card-header border-0 py-3 text-center text-white" style="background:var(--itla-navy);">
+            <h5 class="mb-0 fw-bold">Solicitud de Servicio</h5>
+          </div>
+          <div class="card-body p-4">
+            <form action="#" method="POST">
+              <div class="mb-3">
+                <label for="userName" class="form-label fw-semibold small">
+                  <i class="bi bi-person-fill me-1" style="color:var(--itla-cyan);"></i>Nombre Completo <span class="text-danger">*</span>
+                </label>
+                <input type="text" id="userName" name="userName" class="form-control rounded-3" placeholder="Ej. Juan Pérez" required />
+              </div>
+
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="userEmail" class="form-label fw-semibold small">
+                    <i class="bi bi-envelope-at-fill me-1" style="color:var(--itla-cyan);"></i>Correo <span class="text-danger">*</span>
+                  </label>
+                  <input type="email" id="userEmail" name="userEmail" class="form-control rounded-3" placeholder="usuario@itla.edu.do" required />
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="userID" class="form-label fw-semibold small">
+                    <i class="bi bi-card-text me-1" style="color:var(--itla-cyan);"></i>Matrícula
+                  </label>
+                  <input type="text" id="userID" name="userID" class="form-control rounded-3" placeholder="202X-XXXX" />
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="requestType" class="form-label fw-semibold small">
+                  <i class="bi bi-tag-fill me-1" style="color:var(--itla-cyan);"></i>Tipo de Solicitud <span class="text-danger">*</span>
+                </label>
+                <select id="requestType" name="requestType" class="form-select rounded-3" required>
+                  <option value="" selected disabled>Selecciona...</option>
+                  <option value="queja">Queja / Reclamación</option>
+                  <option value="sugerencia">Sugerencia</option>
+                  <option value="informacion">Información</option>
+                </select>
+              </div>
+
+              <div class="mb-4">
+                <label for="userMessage" class="form-label fw-semibold small">
+                  <i class="bi bi-chat-left-dots-fill me-1" style="color:var(--itla-cyan);"></i>Mensaje <span class="text-danger">*</span>
+                </label>
+                <textarea id="userMessage" name="userMessage" class="form-control rounded-3" rows="3" placeholder="Detalles de tu solicitud..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-itla fw-bold w-100 rounded-3 py-2 text-white">
+                <i class="bi bi-send-fill me-2"></i>Enviar Solicitud
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer style="background:var(--itla-navy-dark);" class="text-white py-5">
+  <div class="container text-center text-md-start">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" height="35" class="mb-3">
+        <p class="small text-white-50">Instituto Tecnológico de Las Américas (ITLA).<br>Excelencia que transforma el futuro.</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <h6 class="fw-bold text-info">Contacto Institucional</h6>
+        <p class="small text-white-50 mb-1">Km. 27 Autopista Las Américas, RD</p>
+        <p class="small text-white-50">809-738-4852 | info@itla.edu.do</p>
+      </div>
+    </div>
+    <hr class="border-secondary my-4">
+    <div class="text-center small text-white-50">© 2026 ITLA — Todos los derechos reservados</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

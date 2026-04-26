@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es-DO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiénes Somos - ITLA</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --itla-green: #135151;
+            --itla-gold: #fab217;
+            --itla-red: #E63946;
+        }
+        body { font-family: 'DM Sans', sans-serif; color: #333; }
+        h1, h2, h3, .font-syne { font-family: 'Syne', sans-serif; }
+        
+        .bg-itla { background-color: var(--itla-green) !important; }
+        .text-itla { color: var(--itla-green) !important; }
+        .text-gold { color: var(--itla-gold) !important; }
+        
+        .hero-section {
+            background: linear-gradient(135deg, #175959 0%, #135151 100%);
+            padding: 80px 0;
+            border-bottom: 5px solid var(--itla-gold);
+        }
+        
+        .card-custom {
+            border-top: 5px solid var(--itla-green);
+            transition: 0.3s;
+            border-radius: 15px;
+        }
+        .card-custom:hover { transform: translateY(-10px); }
+        
+        .breadcrumb-item + .breadcrumb-item::before { color: rgba(255,255,255,0.5); }
+    </style>
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-itla sticky-top shadow">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+            <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" height="35" alt="ITLA">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto fw-medium">
+                <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+       <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" data-bs-toggle="dropdown">Sobre ITLA</a>
+          <ul class="dropdown-menu shadow border-0">
+            <li><a class="dropdown-item" href="quienes-somos.html">Quiénes Somos</a></li>
+            <li><a class="dropdown-item" href="historia.html">Historia</a></li>
+            <li><a class="dropdown-item" href="rectoria.html">Rectoría</a></li>
+            <li><a class="dropdown-item" href="calidad-gestion.html">Calidad</a></li>
+          </ul>
+        </li>
+
+                <li class="nav-item"><a class="nav-link text-white" href="tecnico-superior.html">Carreras</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="transparencia.html">Transparencia</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="hero-section text-white text-center text-md-start">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-center justify-content-md-start mb-3">
+                <li class="breadcrumb-item"><a href="index.html" class="text-white-50 text-decoration-none">Inicio</a></li>
+                <li class="breadcrumb-item active text-white" aria-current="page">Quiénes somos</li>
+            </ol>
+            
+        </nav>
+        <h1 class="display-3 fw-bold">Nuestra Institución</h1>
+        <p class="lead opacity-75">Liderando la innovación tecnológica en el Caribe desde el año 2000.</p>
+    </div>
+</header>
+
+<section class="py-5 bg-white">
+    <div class="container py-4">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <h6 class="text-gold fw-bold text-uppercase mb-3">¿Quiénes Somos?</h6>
+                <h2 class="display-6 fw-bold text-itla mb-4">Formando el talento <span class="text-danger">tecnológico</span> de clase mundial</h2>
+                <p class="lead text-dark">El <strong>Instituto Tecnológico de Las Américas (ITLA)</strong> es el primer y único centro de excelencia técnica superior en la República Dominicana.</p>
+                <p class="text-muted">Nos especializamos en la formación técnica profesional en áreas de alta demanda. Nuestra metodología se basa en la práctica intensiva y el uso de laboratorios de última generación, garantizando que nuestros egresados se inserten de inmediato en el mercado laboral global.</p>
+                
+                <div class="row g-3 mt-4">
+                    <div class="col-sm-6 d-flex align-items-center">
+                        <i class="bi bi-patch-check-fill text-itla fs-4 me-2"></i> <span>Excelencia Académica</span>
+                    </div>
+                    <div class="col-sm-6 d-flex align-items-center">
+                        <i class="bi bi-patch-check-fill text-itla fs-4 me-2"></i> <span>Innovación Constante</span>
+                    </div>
+                    <div class="col-sm-6 d-flex align-items-center">
+                        <i class="bi bi-patch-check-fill text-itla fs-4 me-2"></i> <span>Inserción Laboral</span>
+                    </div>
+                    <div class="col-sm-6 d-flex align-items-center">
+                        <i class="bi bi-patch-check-fill text-itla fs-4 me-2"></i> <span>Premios a la Calidad</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="position-relative">
+                    <div class="ratio ratio-16x9 shadow-lg rounded-4 overflow-hidden border border-5 border-white">
+                        <iframe src="https://www.youtube.com/embed/FCigbF2J6tc" title="Video Institucional ITLA" allowfullscreen></iframe>
+                    </div>
+                    <div class="position-absolute top-0 start-0 translate-middle p-4 bg-gold rounded-circle d-none d-md-block" style="z-index:-1;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 bg-light">
+    <div class="container py-4">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold text-itla">Filosofía Institucional</h2>
+            <div class="bg-gold mx-auto" style="width: 80px; height: 5px; border-radius: 2px;"></div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 card-custom p-4">
+                    <div class="text-center">
+                        <i class="bi bi-rocket-takeoff text-itla fs-1 mb-3"></i>
+                        <h4 class="fw-bold">Misión</h4>
+                    </div>
+                    <p class="text-muted text-center mt-2">Transformar la vida de los ciudadanos a través de la educación técnica superior en tecnologías de vanguardia para contribuir al desarrollo sostenible del país.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 p-4" style="border-top: 5px solid var(--itla-red); border-radius: 15px;">
+                    <div class="text-center">
+                        <i class="bi bi-eye text-danger fs-1 mb-3"></i>
+                        <h4 class="fw-bold">Visión</h4>
+                    </div>
+                    <p class="text-muted text-center mt-2">Ser el centro de referencia líder en la región del Caribe, reconocido por la calidad de sus egresados y su capacidad de innovación tecnológica.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 p-4" style="border-top: 5px solid var(--itla-gold); border-radius: 15px;">
+                    <div class="text-center">
+                        <i class="bi bi-star-fill text-gold fs-1 mb-3"></i>
+                        <h4 class="fw-bold">Valores</h4>
+                    </div>
+                    <ul class="list-unstyled mt-2">
+                        <li class="mb-2"><i class="bi bi-dot text-gold fs-4"></i> Excelencia</li>
+                        <li class="mb-2"><i class="bi bi-dot text-gold fs-4"></i> Integridad</li>
+                        <li class="mb-2"><i class="bi bi-dot text-gold fs-4"></i> Compromiso Social</li>
+                        <li><i class="bi bi-dot text-gold fs-4"></i> Transparencia</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-dark text-white pt-5 pb-4 border-top border-4 border-warning">
+  <div class="container">
+    <div class="row gy-4">
+      
+      <div class="col-lg-4 col-md-12">
+        <div class="bg-white d-inline-block p-2 rounded mb-3">
+          <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" height="45" alt="ITLA" style="filter: brightness(0);">
+        </div>
+        <p class="text-secondary small">
+          Líderes en educación tecnológica en la República Dominicana. Formando los profesionales del futuro con excelencia y valores.
+        </p>
+        <div class="d-flex gap-3 mt-3">
+          <i class="bi bi-facebook text-secondary"></i>
+          <i class="bi bi-instagram text-secondary"></i>
+          <i class="bi bi-twitter-x text-secondary"></i>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-6">
+        <h6 class="text-warning fw-bold mb-3 small text-uppercase">Institución</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="quienes-somos.html" class="text-white-50 text-decoration-none small d-block mb-2">Quiénes Somos</a></li>
+          <li><a href="historia.html" class="text-white-50 text-decoration-none small d-block mb-2">Historia</a></li>
+          <li><a href="rectoria.html" class="text-white-50 text-decoration-none small d-block mb-2">Rectoría</a></li>
+          <li><a href="calidad-gestion.html" class="text-white-50 text-decoration-none small d-block mb-2">Calidad</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6">
+        <h6 class="text-warning fw-bold mb-3 small text-uppercase">Enlaces Rápidos</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="gestion-docente.html" class="text-white-50 text-decoration-none small d-block mb-2">Docentes</a></li>
+          <li><a href="cafe.html" class="text-white-50 text-decoration-none small d-block mb-2">Café Digital</a></li>
+          <li><a href="transparencia.html" class="text-white-50 text-decoration-none small d-block mb-2">Transparencia</a></li>
+          <li><a href="contacto.html" class="text-white-50 text-decoration-none small d-block mb-2">Contacto</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none small d-block mb-2">Carreras</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-12">
+        <h6 class="text-warning fw-bold mb-3 small text-uppercase">Contacto</h6>
+        <p class="text-white-50 small mb-2">
+          <i class="bi bi-geo-alt-fill text-warning me-2"></i>Km. 27 Autopista Las Américas, RD.
+        </p>
+        <p class="text-white-50 small mb-2">
+          <i class="bi bi-telephone-fill text-warning me-2"></i>809-738-4852
+        </p>
+        <p class="text-white-50 small">
+          <i class="bi bi-envelope-fill text-warning me-2"></i>info@itla.edu.do
+        </p>
+      </div>
+
+    </div>
+
+    <div class="row mt-5 pt-3 border-top border-secondary align-items-center">
+      <div class="col-md-6 text-center text-md-start">
+        <span class="text-secondary small">© 2026 Instituto Tecnológico de Las Américas</span>
+      </div>
+      <div class="col-md-6 text-center text-md-end">
+        <div class="d-flex justify-content-center justify-content-md-end gap-2 opacity-50">
+           <img src="https://itla.edu.do/wp-content/uploads/2023/04/nortic-a2.png" height="30" style="filter: grayscale(1) invert(1);">
+           <img src="https://itla.edu.do/wp-content/uploads/2023/04/nortic-a3.png" height="30" style="filter: grayscale(1) invert(1);">
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

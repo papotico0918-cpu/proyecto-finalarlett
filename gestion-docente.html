@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es-DO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión Docente – ITLA</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --itla-navy:     #135151;
+      --itla-navy-dark:#0a2a2a;
+      --itla-cyan:     #1e8e98;
+      --itla-gold:     #f5a623;
+    }
+    
+    body { font-family: 'DM Sans', sans-serif; background-color: #f8f9fa; }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Syne', sans-serif; }
+
+    /* Animaciones */
+    .fade-in-up { animation: fadeInUp 0.8s ease-out forwards; }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Estilos de Tarjetas de Servicio */
+    .service-card {
+      border: none;
+      border-left: 4px solid var(--itla-cyan);
+      background: white;
+      transition: all 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateX(10px);
+      border-left-color: var(--itla-gold);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .bg-itla-gradient {
+      background: linear-gradient(135deg, var(--itla-navy) 0%, #17314b 100%);
+    }
+
+    .btn-itla {
+      background-color: var(--itla-navy);
+      color: white;
+      font-weight: 600;
+      border-radius: 50px;
+      transition: all 0.3s;
+    }
+    .btn-itla:hover {
+      background-color: var(--itla-cyan);
+      color: white;
+    }
+
+    /* Contenedor para que el logo blanco se vea en el nav blanco */
+    .logo-container-nav {
+      background-color: var(--itla-navy);
+      padding: 8px 15px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+
+<div class="py-2 small text-white" style="background: var(--itla-navy-dark);">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div class="d-none d-md-block small opacity-75">
+      <i class="bi bi-person-badge me-1"></i> Portal exclusivo para personal docente
+    </div>
+    <div class="d-flex gap-3">
+      <a href="mailto:gestiondocente@itla.edu.do" class="text-white text-decoration-none small"><i class="bi bi-envelope-fill me-1"></i>gestiondocente@itla.edu.do</a>
+      <a href="tel:8097384852" class="text-white text-decoration-none small"><i class="bi bi-telephone-fill me-1"></i>Ext. 339</a>
+    </div>
+  </div>
+</div>
+
+<header class="sticky-top shadow-sm bg-white">
+  <nav class="navbar navbar-expand-lg navbar-light py-3">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <div class="logo-container-nav">
+          <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA Logo" height="40" />
+        </div>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#itlaNav">
+        <i class="bi bi-list fs-2 text-primary"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="itlaNav">
+        <ul class="navbar-nav ms-auto gap-2">
+         
+        <li class="nav-item">
+          <a class="nav-link fw-semibold text-itla" href="index.html" style="font-family:'Sora',sans-serif;font-size:.88rem;">Inicio</a>
+        </li>
+        
+
+        <!-- Sobre ITLA -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle fw-semibold text-itla active" href="#" data-bs-toggle="dropdown"
+             style="font-family:'Sora',sans-serif;font-size:.88rem;" aria-current="page">Sobre ITLA</a>
+          <ul class="dropdown-menu rounded-3 shadow border p-2">
+            <li><a class="dropdown-item rounded-2 small py-2 fw-medium text-itla" href="quienes-somos.html" style="font-family:'Sora',sans-serif;">Quiénes somos</a></li>
+            <li><a class="dropdown-item rounded-2 small py-2 fw-medium text-itla" href="historia.html"      style="font-family:'Sora',sans-serif;">Historia</a></li>
+            <li><a class="dropdown-item rounded-2 small py-2 fw-medium text-itla" href="#" onclick="return bloquear(event)" style="font-family:'Sora',sans-serif;">Organigrama</a></li>
+            <li><a class="dropdown-item rounded-2 small py-2 fw-medium text-itla active" href="rectoria.html" style="font-family:'Sora',sans-serif;">Rectoría</a></li>
+            <li><a class="dropdown-item rounded-2 small py-2 fw-medium text-itla" href="#" onclick="return bloquear(event)" style="font-family:'Sora',sans-serif;">Vicerrectoría</a></li>
+            <li><a class="dropdown-item rounded-2 small py-2 fw-medium text-itla" href="#" onclick="return bloquear(event)" style="font-family:'Sora',sans-serif;">Marco legal</a></li>
+            <li><a class="dropdown-item rounded-2 small py-2 fw-medium text-itla" href="#" onclick="return bloquear(event)" style="font-family:'Sora',sans-serif;">Normativas Académicas</a></li>
+            <li><a class="dropdown-item rounded-2 small py-2 fw-medium text-itla" href="calidad-gestion.html" style="font-family:'Sora',sans-serif;">Calidad en la gestión</a></li>
+          </ul>
+        </li>
+
+      </div>
+    </div>
+  </nav>
+</header>
+
+<section class="bg-itla-gradient py-5 text-white">
+  <div class="container py-4 fade-in-up">
+    <h1 class="display-5 fw-bold mb-2"><i class="bi bi-briefcase-fill me-3 text-info"></i>Gestión Docente</h1>
+    <p class="lead opacity-75">Servicios administrativos y soporte integral para nuestro cuerpo académico.</p>
+  </div>
+</section>
+
+<main class="container py-5">
+  <div class="row g-5">
+    
+    <div class="col-lg-8 fade-in-up">
+      <div class="mb-5">
+        <h3 class="fw-bold text-dark mb-4">Misión del Departamento</h3>
+        <p class="text-secondary lh-lg">
+          El Departamento de Gestión Docente es responsable de planificar, dirigir y supervisar todos los procesos relacionados con la vida laboral de nuestros maestros. Trabajamos bajo los estándares de la Administración Pública para asegurar que tu labor institucional cuente con el respaldo administrativo necesario.
+        </p>
+      </div>
+
+      <h3 class="fw-bold text-dark mb-4">Trámites y Servicios</h3>
+      
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card service-card h-100 p-4 shadow-sm">
+            <div class="text-info fs-3 mb-3"><i class="bi bi-patch-check"></i></div>
+            <h5 class="fw-bold">Certificaciones Laborales</h5>
+            <p class="small text-muted">Solicitudes de lunes a miércoles. Entrega los viernes de la misma semana.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card service-card h-100 p-4 shadow-sm">
+            <div class="text-info fs-3 mb-3"><i class="bi bi-file-earmark-diff"></i></div>
+            <h5 class="fw-bold">Retención de Impuestos</h5>
+            <p class="small text-muted">Gestión de cartas de retención de ISR y otros comprobantes fiscales.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4">
+      <div class="sticky-top" style="top: 100px;">
+        <div class="card border-0 shadow-sm rounded-4 overflow-hidden mb-4">
+          <div class="p-3 text-white text-center" style="background: var(--itla-navy);">
+            <h6 class="fw-bold mb-0">Atención al Docente</h6>
+          </div>
+          <div class="p-4">
+            <div class="mb-3">
+              <label class="small text-uppercase fw-bold text-muted d-block">WhatsApp</label>
+              <a href="https://wa.me/18097049541" class="text-decoration-none fw-bold text-dark">+1 (809) 704-9541</a>
+            </div>
+            <div class="mb-3">
+              <label class="small text-uppercase fw-bold text-muted d-block">Teléfono Fijo</label>
+              <span class="fw-bold text-dark">(809) 738-4852</span>
+              <p class="small text-muted mb-0">Ext. 339, 340 y 392</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="bg-dark text-white pt-5 pb-4 border-top border-4 border-warning">
+  <div class="container">
+    <div class="row gy-4">
+      
+      <div class="col-lg-4 col-md-12">
+        <div class="bg-white d-inline-block p-2 rounded mb-3">
+          <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" height="45" alt="ITLA" style="filter: brightness(0);">
+        </div>
+        <p class="text-secondary small">
+          Líderes en educación tecnológica en la República Dominicana. Formando los profesionales del futuro con excelencia y valores.
+        </p>
+        <div class="d-flex gap-3 mt-3">
+          <i class="bi bi-facebook text-secondary"></i>
+          <i class="bi bi-instagram text-secondary"></i>
+          <i class="bi bi-twitter-x text-secondary"></i>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-6">
+        <h6 class="text-warning fw-bold mb-3 small text-uppercase">Institución</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="quienes-somos.html" class="text-white-50 text-decoration-none small d-block mb-2">Quiénes Somos</a></li>
+          <li><a href="historia.html" class="text-white-50 text-decoration-none small d-block mb-2">Historia</a></li>
+          <li><a href="rectoria.html" class="text-white-50 text-decoration-none small d-block mb-2">Rectoría</a></li>
+          <li><a href="calidad-gestion.html" class="text-white-50 text-decoration-none small d-block mb-2">Calidad</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6">
+        <h6 class="text-warning fw-bold mb-3 small text-uppercase">Enlaces Rápidos</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="gestion-docente.html" class="text-white-50 text-decoration-none small d-block mb-2">Docentes</a></li>
+          <li><a href="cafe.html" class="text-white-50 text-decoration-none small d-block mb-2">Café Digital</a></li>
+          <li><a href="transparencia.html" class="text-white-50 text-decoration-none small d-block mb-2">Transparencia</a></li>
+          <li><a href="contacto.html" class="text-white-50 text-decoration-none small d-block mb-2">Contacto</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none small d-block mb-2">Carreras</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-12">
+        <h6 class="text-warning fw-bold mb-3 small text-uppercase">Contacto</h6>
+        <p class="text-white-50 small mb-2">
+          <i class="bi bi-geo-alt-fill text-warning me-2"></i>Km. 27 Autopista Las Américas, RD.
+        </p>
+        <p class="text-white-50 small mb-2">
+          <i class="bi bi-telephone-fill text-warning me-2"></i>809-738-4852
+        </p>
+        <p class="text-white-50 small">
+          <i class="bi bi-envelope-fill text-warning me-2"></i>info@itla.edu.do
+        </p>
+      </div>
+
+    </div>
+
+    <div class="row mt-5 pt-3 border-top border-secondary align-items-center">
+      <div class="col-md-6 text-center text-md-start">
+        <span class="text-secondary small">© 2026 Instituto Tecnológico de Las Américas</span>
+      </div>
+      <div class="col-md-6 text-center text-md-end">
+        <div class="d-flex justify-content-center justify-content-md-end gap-2 opacity-50">
+           <img src="https://itla.edu.do/wp-content/uploads/2023/04/nortic-a2.png" height="30" style="filter: grayscale(1) invert(1);">
+           <img src="https://itla.edu.do/wp-content/uploads/2023/04/nortic-a3.png" height="30" style="filter: grayscale(1) invert(1);">
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
